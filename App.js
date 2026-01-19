@@ -5,7 +5,7 @@ import imgVerde from './assets/green.jpg';
 
 export default function App() {
   return (
-    <View>
+    <View style={{ flex: 1 }}>
       <Pontos imagem={imgAzul} rotacionar={true} />
       <Pontos imagem={imgVerde} rotacionar={false} />
     </View>
